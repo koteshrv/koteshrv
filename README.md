@@ -1,21 +1,10 @@
 ### Hi, I'm Hari 👋
 
-API & Cloud Platform Engineer based in Hyderabad. I design and run multi-tenant API platforms on Azure, with a focus on
-Azure API Management, Apigee Hybrid and AI gateways in front of Azure AI Foundry. I like platform work where the goal is
-to make other teams fast and safe: self-service deployments, least-privilege access and gateways that are easy to
-operate. In my own time I build products and hardware projects end to end.
+API & Cloud Platform Engineer in Hyderabad. I build and run multi-tenant API platforms on Azure, mostly around
+Azure API Management, AI gateways in front of Azure AI Foundry, and Apigee Hybrid. I like platform work that makes other
+teams fast and safe, and I build products and hardware projects end to end in my own time.
 
-**What I work on**
-
-- **AI gateway**: Azure API Management (internal VNet) in front of Azure AI Foundry, with Entra ID JWT validation,
-  Managed Identity auth, Content Safety, semantic caching, token limits and load balancing with spillover.
-- **APIOps and access**: a self-service deployment engine and Admin API for API teams, plus a Just-In-Time RBAC
-  service that keeps many teams on one shared APIM instance within Azure's role-assignment limits.
-- **Azure platform and networking**: Application Gateway and WAF, Private Endpoints, Container Apps, AKS, Logic Apps,
-  and APIM self-hosted gateways on on-prem Kubernetes via Google Cloud Fleet.
-- **Apigee Hybrid and migrations**: operated Apigee Hybrid on multi-region AKS, and helped move APIs from Apigee and
-  Oracle API Gateway to APIM.
-- **AI agents for API teams**: agents in the project template so teams deploy APIs from VS Code.
+**Focus:** Azure API Management · AI gateways · APIOps · Just-In-Time access · Kubernetes · Apigee Hybrid
 
 **Now:** [**CareerAgent**](https://github.com/koteshrv/career-agent): an open-source, self-hostable job search
 assistant. It crawls company career sites, ranks jobs against your resume, drafts tailored resumes and cover letters,
@@ -45,5 +34,7 @@ microcontroller in them.
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+
+More about my work on [LinkedIn](https://www.linkedin.com/in/koteshrv).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-koteshrv-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koteshrv)
