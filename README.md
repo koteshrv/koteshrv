@@ -10,10 +10,9 @@ pgvector, Docker. Hosted at [careeragent.fyi](https://careeragent.fyi).
 
 **Other projects**
 
-- [orbit-gateway](https://github.com/koteshrv/orbit-gateway): a lightweight multi-tenant API gateway in Spring Boot.
 - [Serve-bot](https://github.com/koteshrv/Serve-bot): a food-serving line-follower robot built for an old age home (Arduino).
 - [Food-and-Medicine-Remainder-ESP8266](https://github.com/koteshrv/Food-and-Medicine-Remainder-ESP8266-Public): meal and medicine reminders with Telegram alerts.
-- [Vargi_Bots_1418](https://github.com/koteshrv/Vargi_Bots_1418): e-Yantra Robotics Competition 2020-21.
+- Water tank automation: ESPHome and Home Assistant on a Raspberry Pi. Five-level probe sensing, bore and motor flow detection, and pump current and voltage monitoring with relay control.
 
 **Tools I use**
 
