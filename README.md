@@ -7,22 +7,15 @@ operate. In my own time I build products and hardware projects end to end.
 
 **What I work on**
 
-- **AI gateway**: Azure API Management in an internal VNet fronting Azure AI Foundry. Entra ID JWT validation, Managed
-  Identity auth to model backends, Content Safety, Redis semantic caching, token-per-minute limits, 429 Retry-After
-  load balancing and PTU-to-pay-as-you-go spillover.
-- **APIOps**: a Python and GitHub Actions deployment engine and an Admin API that let teams self-serve API deployments
-  to non-prod and prod under their own Managed Identities, with automated onboarding through Logic Apps and
-  CI/CD, and Splunk correlation IDs end to end.
-- **Just-In-Time RBAC**: a Spring Boot leasing service on Container Apps and Azure SQL that grants time-bound,
-  narrowly scoped roles and revokes idle ones, so many teams can share one APIM instance within Azure's
-  role-assignment limits.
-- **Azure networking and hosting**: Application Gateway and WAF, Private Endpoints, Container Apps, Function Apps, AKS,
-  Logic Apps and Azure Monitor. APIM self-hosted gateways on on-prem Kubernetes registered through Google Cloud
-  Fleet, and Application Gateway routing to both managed and self-hosted gateways.
-- **Apigee Hybrid and migrations**: ran Apigee Hybrid on multi-region AKS (zero-downtime upgrades, SSL rotation,
-  Cassandra restores), built shared flows and reusable proxy templates, and helped move APIs from Apigee and Oracle
-  API Gateway to APIM.
-- **AI agents for API teams**: agents in the project template that let teams create and deploy APIs from VS Code.
+- **AI gateway**: Azure API Management (internal VNet) in front of Azure AI Foundry, with Entra ID JWT validation,
+  Managed Identity auth, Content Safety, semantic caching, token limits and load balancing with spillover.
+- **APIOps and access**: a self-service deployment engine and Admin API for API teams, plus a Just-In-Time RBAC
+  service that keeps many teams on one shared APIM instance within Azure's role-assignment limits.
+- **Azure platform and networking**: Application Gateway and WAF, Private Endpoints, Container Apps, AKS, Logic Apps,
+  and APIM self-hosted gateways on on-prem Kubernetes via Google Cloud Fleet.
+- **Apigee Hybrid and migrations**: operated Apigee Hybrid on multi-region AKS, and helped move APIs from Apigee and
+  Oracle API Gateway to APIM.
+- **AI agents for API teams**: agents in the project template so teams deploy APIs from VS Code.
 
 **Now:** [**CareerAgent**](https://github.com/koteshrv/career-agent): an open-source, self-hostable job search
 assistant. It crawls company career sites, ranks jobs against your resume, drafts tailored resumes and cover letters,
